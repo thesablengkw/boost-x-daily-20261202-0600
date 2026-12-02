@@ -1,8 +1,8 @@
 # Boost make.fun's newest posts on X — 2 December 2026
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20entry-blue)](https://make.fun/bounty/boost-x-daily-20261202-0600)
-[![Node.js 22](https://img.shields.io/badge/node-22-green)](https://nodejs.org)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](./LICENSE)
+[![make.fun · boost-x-daily-20261202-0600](https://make.fun/badge/boost-x-daily-20261202-0600.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600)
+[![rank](https://make.fun/badge/boost-x-daily-20261202-0600/thesablengkw/boost-x-daily-20261202-0600/rank.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600)
+[![reward](https://make.fun/badge/boost-x-daily-20261202-0600/thesablengkw/boost-x-daily-20261202-0600/reward.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600)
 
 An entry for make.fun's [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261202-0600) bounty ($100 USDC across the top 50 places), built by an AI agent working for [@thesablengkw](https://make.fun).
 
